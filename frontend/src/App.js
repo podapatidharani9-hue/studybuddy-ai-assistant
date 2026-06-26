@@ -21,7 +21,7 @@ function App() {
     setLoading(true);
 
     try {
-      const res = await fetch("http://localhost:5001/ask", {
+      const res = await fetch("https://studybuddy-ai-assistant.onrender.com/upload", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
@@ -69,7 +69,7 @@ function App() {
     formData.append("pdf", file);
 
     try {
-      const res = await fetch("http://localhost:5001/upload", {
+      const res = await fetch("https://studybuddy-ai-assistant.onrender.com/ask", {
         method: "POST",
         body: formData
       });
