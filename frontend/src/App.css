@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #020617;
+  color: white;
+}
+
+.app {
+  height: 100vh;
+  display: flex;
+  background: linear-gradient(135deg, #020617, #0f172a);
+}
+
+.sidebar {
+  width: 260px;
+  background: #020617;
+  border-right: 1px solid #1e293b;
+  padding: 24px;
+}
+
+.sidebar h2 {
+  margin: 0;
+  color: #38bdf8;
+}
+
+.sidebar p {
+  color: #94a3b8;
+}
+
+.uploadBtn {
+  display: block;
+  margin-top: 30px;
+  padding: 12px;
+  text-align: center;
+  background: #2563eb;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.uploadBtn input {
+  display: none;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding: 24px;
+  border-bottom: 1px solid #1e293b;
+  background: rgba(15, 23, 42, 0.8);
+}
+
+.header h1 {
+  margin: 0;
+}
+
+.header p {
+  margin: 6px 0 0;
+  color: #94a3b8;
+}
+
+.chatBox {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.welcome {
+  margin: auto;
+  text-align: center;
+  color: #cbd5e1;
+}
+
+.message {
+  max-width: 70%;
+  padding: 14px 16px;
+  margin: 10px 0;
+  border-radius: 14px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.user {
+  align-self: flex-end;
+  background: #2563eb;
+}
+
+.ai {
+  align-self: flex-start;
+  background: #1e293b;
+  border: 1px solid #334155;
+}
+
+.inputArea {
+  display: flex;
+  gap: 12px;
+  padding: 20px;
+  border-top: 1px solid #1e293b;
+  background: #020617;
+}
+
+.inputArea input {
+  flex: 1;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: white;
+  outline: none;
+}
+
+.inputArea input::placeholder {
+  color: #64748b;
+}
+
+.inputArea button {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 12px;
+  background: #22c55e;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.inputArea button:disabled {
+  background: #64748b;
+  cursor: not-allowed;
+}
